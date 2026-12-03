@@ -1,5 +1,16 @@
 # Financial Performance & Data Analytics
 
+## Table of Contents
+
+1. [Project Overview](#1-project-overview)
+2. [Tech Stack](#2-tech-stack)
+3. [Project Workflow](#3-project-workflow)
+4. [Python ETL & Data Validation](#4-python-etl--data-validation)
+5. [SQL Financial Analysis & KPI Framework](#5-sql-financial-analysis--kpi-framework)
+6. [Power BI Dashboard & Financial Insights](#6-power-bi-dashboard--financial-insights)
+7. [Repository Structure](#7-repository-structure)
+8. [Key Skills Demonstrated](#8-key-skills-demonstrated)
+
 ## 1. Project Overview
 
 This project demonstrates an end-to-end financial and data analytics workflow using six years of publicly reported financial data (2020–2025) from a multinational logistics group.
