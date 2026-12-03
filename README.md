@@ -188,7 +188,7 @@ Selected Cost Ratio stood at 90.41% in FY2025, broadly unchanged from 90.52% in 
 
 In FY2025, Purchased Goods & Services accounted for 49.38% of revenue, followed by Staff Costs at 34.11% and Other Operating Expenses at 6.92%. These three categories together represented 90.41% of revenue.
 
-**3. Lower Purchased Good & Services Ratio Drove the FY2025 Improvement**
+**3. Lower Purchased Goods & Services Ratio Drove the FY2025 Improvement**
 
 Selected Cost Ratio decreased by 0.61 percentage points in FY2025. The reduction in Purchased Goods & Services Ratio (-1.42 pp) more than offset increases in Staff Costs (+0.49 pp) and Other Operating Expenses (+0.32 pp).
 
